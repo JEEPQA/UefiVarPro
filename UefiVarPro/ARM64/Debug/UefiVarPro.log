@@ -1,0 +1,52 @@
+﻿  main.cpp
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(49,16): warning C4477: “printf”: 格式字符串“%lld”需要类型“__int64”的参数，但可变参数 1 拥有了类型“int”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(49,16):
+      请考虑在格式字符串中使用“%d”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(49,16):
+      请考虑在格式字符串中使用“%I32d”
+  
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(118,23): warning C4018: “<”: 有符号/无符号不匹配
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(128,23): warning C4018: “<”: 有符号/无符号不匹配
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(165,16): warning C4477: “printf”: 格式字符串“%lld”需要类型“__int64”的参数，但可变参数 1 拥有了类型“int”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(165,16):
+      请考虑在格式字符串中使用“%d”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(165,16):
+      请考虑在格式字符串中使用“%I32d”
+  
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(168,23): warning C4018: “<”: 有符号/无符号不匹配
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20): warning C4477: “printf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“WCHAR *”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20):
+      请考虑在格式字符串中使用“%ls”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20):
+      请考虑在格式字符串中使用“%lls”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20):
+      请考虑在格式字符串中使用“%Ls”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20):
+      请考虑在格式字符串中使用“%ws”
+  
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20): warning C4477: “printf”: 格式字符串“%lld”需要类型“__int64”的参数，但可变参数 2 拥有了类型“int”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20):
+      请考虑在格式字符串中使用“%d”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(203,20):
+      请考虑在格式字符串中使用“%I32d”
+  
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(218,20): warning C4477: “printf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“WCHAR *”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(218,20):
+      请考虑在格式字符串中使用“%ls”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(218,20):
+      请考虑在格式字符串中使用“%lls”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(218,20):
+      请考虑在格式字符串中使用“%Ls”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(218,20):
+      请考虑在格式字符串中使用“%ws”
+  
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(229,16): warning C4477: “printf”: 格式字符串“%lld”需要类型“__int64”的参数，但可变参数 1 拥有了类型“int”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(229,16):
+      请考虑在格式字符串中使用“%d”
+      E:\C++\UefiVarPro\UefiVarPro\main.cpp(229,16):
+      请考虑在格式字符串中使用“%I32d”
+  
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(239,9): warning C4101: “Status”: 未引用的局部变量
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(104,1): warning C4715: “test”: 不是所有的控件路径都返回值
+E:\C++\UefiVarPro\UefiVarPro\main.cpp(234,1): warning C4715: “SetEfiPxeOneTime”: 不是所有的控件路径都返回值
+  UefiVarPro.vcxproj -> E:\C++\UefiVarPro\ARM64\Debug\UefiVarPro.exe
